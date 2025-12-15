@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "inputFile": "testcase1.json",
+      "n": 4,
+      "k": 3,
+      "constantC": "3"
+    },
+    {
+      "inputFile": "testcase2.json",
+      "n": 10,
+      "k": 7,
+      "constantC": "-6290016743746474000"
+    }
+  ]
+}
